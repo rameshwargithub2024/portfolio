@@ -31,28 +31,28 @@ const imageAltText = "desktop with books and laptop";
  */
 const projectList = [
   {
-    title: "10 Things To Know About Azure Static Web Apps 🎉",
+    title: "Shoppers Stop: Full-Featured Online Storefront 🎉",
     description:
-      "Collaboration to create a beginner friendly article to help explain Azure Static Web Apps and tooling to get started.",
-    url: "https://dev.to/azure/10-things-to-know-about-azure-static-web-apps-3n4i",
+      "Shoppers Stop is a responsive e-commerce web app enabling users to browse products, view details, manage carts, and experience seamless shopping with modern web technologies.",
+    url: " https://rameshwargithub2024.github.io/ShoppersStop/",
   },
   {
-    title: "Web Development for Beginners",
+    title: "Arya-AI Clone – An Interactive AI-Powered Web Application",
     description:
-      "Contributed sketch note imagery to accompany each lesson. These help provide visual representation of what is being taught.",
-    url: "https://github.com/microsoft/web-dev-for-beginners",
+      "Gemini AI Clone is a responsive web application built with React.js, Node.js, and the Gemini API. It enables users to interact with AI through real-time prompts and responses, showcasing seamless integration of frontend and backend technologies.",
+    url: "https://rameshwargithub2024.github.io/Arya-Ai/",
   },
   {
-    title: "My Resume Site",
+    title: "Css For Begineer",
     description:
-      "Created from Microsoft's resume workshop and deployed to GitHub pages. Includes my experience and design abilities.",
-    url: "https://github.com/microsoft/workshop-library/tree/main/full/build-resume-website",
+      "A responsive web project built with HTML, CSS, and JavaScript. It demonstrates interactive features, dynamic logic, and modern styling to create a smooth, user-friendly, and visually appealing browsing experience",
+    url: "https://rameshwargithub2024.github.io/CSS-Mini-Project/",
   },
   {
-    title: "GitHub Codespaces and github.dev",
+    title: "CodeCraft: Your Online Coding Mentor",
     description:
-      "Video interview to explain when to use GitHub.dev versus GitHub Codespaces, and how best to use each tool.",
-    url: "https://www.youtube.com/watch?v=c3hHhRME_XI",
+      "Interactive online coding platform offering beginner to advanced courses, real-time practice, projects, and mentorship to build strong programming skills.",
+    url: "#",
   },
 ];
 
